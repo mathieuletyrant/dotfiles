@@ -137,7 +137,7 @@ defaults write NSGlobalDomain com.apple.swipescrolldirection -bool false
 defaults write digital.twisted.noTunes replacement /Applications/Spotify.app
 
 # Open at login (skips apps not installed or already listed)
-for app in Tinycast noTunes HABar Hex DockDoor Hyperduck WhatThePort OpalMini; do
+for app in Tinycast noTunes HABar Hex DockDoor Hyperduck WhatThePort OpalMini Deskwalk; do
   app_path="/Applications/$app.app"
   [ -d "$app_path" ] || continue
   osascript -e "tell application \"System Events\" to if not (exists login item \"$app\") then make login item at end with properties {path:\"$app_path\", hidden:true}" > /dev/null

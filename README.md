@@ -31,7 +31,7 @@ Shell, Git, terminal, apps and Claude Code, symlinked with GNU Stow and installe
 
 **Apps**
 
-- 📦 **Brewfile**: 31 formulae, 27 casks, 2 App Store apps, 38 VS Code extensions, npm and uv tools
+- 📦 **Brewfile**: 31 formulae, 28 casks, 2 App Store apps, 38 VS Code extensions, npm and uv tools
 - 👻 **Ghostty** config: translucent window, bar cursor, big scrollback
 - 🏠 App settings: HABar, Tinycast, gh, 1Password SSH agent
 

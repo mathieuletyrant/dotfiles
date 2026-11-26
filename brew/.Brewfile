@@ -88,6 +88,8 @@ cask "xykong/tap/flux-markdown", trusted: true
 cask "font-meslo-lg-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
+# Drive a WalkingPad from the menu bar and send sessions to Apple Health
+cask "mathieuletyrant/tap/deskwalk", trusted: true
 # Native menu bar app for Home Assistant
 cask "mathieuletyrant/tap/habar", trusted: true
 # Local voice dictation
