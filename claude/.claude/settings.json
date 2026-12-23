@@ -2,6 +2,11 @@
   "env": {
     "CLAUDE_CODE_DISABLE_TERMINAL_TITLE": "1"
   },
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
+  "model": "opus",
   "hooks": {
     "PreToolUse": [
       {
@@ -62,6 +67,7 @@
   "tui": "fullscreen",
   "skipDangerousModePermissionPrompt": true,
   "theme": "light",
+  "agentPushNotifEnabled": true,
   "autoMode": {
     "environment": [
       "### Org-wide",
@@ -90,8 +96,5 @@
       "**Org-specific CLIs**: None configured — note personal CLIs seen in shell history (gw, cswap, fleetctl, retroscan, rtk, autoscan, osxphotos) are user tools, not org-specific"
     ]
   },
-  "attribution": {
-    "commit": "",
-    "pr": ""
-  }
+  "inputNeededNotifEnabled": false
 }

@@ -148,6 +148,28 @@
       "inMenuBar" : false,
       "kind" : "climate",
       "name" : ""
+    },
+    {
+      "armService" : "alarm_arm_away",
+      "color" : "",
+      "entityId" : "camera.exterieur_camera_portail",
+      "icon" : "",
+      "id" : "52110ADF-9662-4FCC-9AB4-D6607A0E8E58",
+      "inDashboard" : true,
+      "inMenuBar" : false,
+      "kind" : "camera",
+      "name" : ""
+    },
+    {
+      "armService" : "alarm_arm_away",
+      "color" : "",
+      "entityId" : "camera.bureau_mathieu",
+      "icon" : "",
+      "id" : "D01EDA30-8976-424D-BA88-6BCD01B0D6B9",
+      "inDashboard" : true,
+      "inMenuBar" : false,
+      "kind" : "camera",
+      "name" : ""
     }
   ]
 }
